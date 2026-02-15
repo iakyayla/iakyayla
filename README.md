@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, Welcome to Ibrahim's Lab</h1>
-<h3 align="center">Founder of Okinar | CTO | Msc Computer Engineer | Deep Software Architecture | Advanced Web Applications | Developing Professional Software Since 2007</h3>
+<h3 align="center">Founder of Okinar | CTO | Msc Computer Engineer | Developing Professional Software Since 2007</h3>
 <h2 align="center">Some projects I worked on</h2>
 <p align="center">
   <a href="https://okinar.com"><img src="https://okinar.com/assets/customize/logo_w.svg" alt="okinar" width="120"></a>
