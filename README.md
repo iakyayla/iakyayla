@@ -1,6 +1,6 @@
 <div align="center">
   <h1>Hi there, I'm Ibrahim 👋</h1>
-  <h3>Founder of Okinar | CTO | MSc Computer Engineer</h3>
+  <h3>Founder of Okinar | CEO | MSc Computer Engineer</h3>
   <p>Developing Professional Software Solutions Since 2007</p>
 
   <a href="https://linkedin.com/in/ibrahimakyayla" target="_blank">
